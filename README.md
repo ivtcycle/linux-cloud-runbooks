@@ -91,7 +91,7 @@ EC2 INSTANCE
 ```
 
 The reason it worked is that the new private key and the new public key were a matching cryptographic pair.
-The server had the public key in authorized_keys, while I possessed the corresponding private key.
+The server had the public key in ```authorized_keys```, while I possessed the corresponding private key.
 
 
 # **Side Note:**
