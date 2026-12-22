@@ -1,4 +1,4 @@
-# **Recovering an EC2 Instance After Losing the SSH Private Key**
+# **Recovering an EC2 Instance After Losing an SSH Private Key**
 
 Lost the original private key ```(server.pem)``` that had been in use for SSH into an EC2 instance. People on Stack Exchange were saying you were screwed if you lost it. Was not accepting that. 
 
