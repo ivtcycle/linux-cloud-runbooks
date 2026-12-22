@@ -63,8 +63,6 @@ You can then use:
 and authenticate successfully.
 ________________________________________
 ```
-The server has the public key
-
 OLD server.pem (PRIVATE KEY) ← LOST
           │
           │ corresponding public key
