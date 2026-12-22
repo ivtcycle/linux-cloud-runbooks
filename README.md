@@ -48,7 +48,7 @@ Restrict the private key so user can read it:
 
 ### **7. Rename the replacement key**
 
-Renam the new private key:
+Rename the new private key:
 
 ```EC2.pem``` → ```server.pem```
 
